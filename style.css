@@ -539,41 +539,89 @@ a {
   background: #111;
 }
 
+/*carrossel dos planos de pagamento*/
+
+.carrossel-infinito {
+  overflow: hidden;
+  width: 100%;
+  padding: 20px 0;
+}
+
+.trilha {
+  display: flex;
+  width: max-content;
+  /* Faz a trilha ter a soma exata dos dois grupos */
+  animation: rolar 15s linear infinite;
+}
+
+.grupo {
+  display: flex;
+  gap: 16px;
+  padding-right: 16px;
+  /* Deve ser igual ao gap */
+}
+
+.cartoes {
+  flex: 0  0 250px;
+  background: yellow;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  height: 79%;
+ 
+  
+}
+
+.cartoes:hover {
+
+  transform: scale(1.02);
+  transition: 1s ease-in-out;
+}
+
+/* Pausa a rolagem ao passar o mouse */
+.carrossel-infinito:hover .trilha {
+  animation-play-state: paused;
+}
+
+@keyframes rolar {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+    /* Move exatamente a largura de 1 grupo */
+  }
+}
+
 
 .cardsplans {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 10px;
+  gap: 5px;
   text-align: center;
 
 
-}
-
-.titleplans {
-  background: var(--black);
-  font-size: 2.1rem;
-  color: var(--white);
-  font-weight: 900;
-  border-radius: 20px;
-  border: 2px solid var(--black);
-  padding: 25px;
-  margin-bottom: 10px;
-  text-shadow: 1px 1px 2px yellow,
-    1px 1px 2px red;
 }
 
 .cardssec {
 
   background: var(--black);
-  border-radius: 20px;
+  border-radius: 10px;
   color: var(--white);
-  text-align: center;
-  min-width: auto;
+  text-align: left;
+  min-height: 100vh;
+  display: grid;
   justify-content: center;
-  align-items: center;
+  align-items: flex-start;
   padding: 20px;
+  line-height: 1.5rem;
+  
+
 
 }
+
+
 
 /* Animação nos preços da seção planos*/
 
@@ -591,20 +639,11 @@ a {
   }
 }
 
-.pricesec,
-.pricesecm1,
-.pricesecm {
-  display: inline-block;
-  animation: pulsar 1.5s infinite ease-in-out;
-  text-shadow: 1px 1px 2px yellow,
-    1px 1px 2px red;
-
-}
 
 
 .price {
   color: var(--white);
-  font-size: 3.9rem;
+  font-size: 5.9rem;
   font-weight: 900;
 
 }
@@ -613,65 +652,6 @@ a {
   color: var(--white);
   font-size: 3.4rem;
   font-weight: 500;
-  margin-top: -20px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-
-}
-
-.topic {
-  font-size: 1.5rem;
-  color: var(--yellow);
-  display: flex;
-  align-items: center;
-  /* Centraliza a linha verticalmente com o texto */
-  gap: 12px;
-  text-align: justify;
-}
-
-.topic::after {
-  content: "";
-  /* Obrigatório para o pseudo-elemento aparecer */
-  flex: 1;
-  /* Faz a linha ocupar todo o espaço restante */
-  height: 1px;
-  /* Espessura do risco */
-  background-color: var(--yellow);
-  /* Cor do risco */
-}
-
-.topicsec {
-  color: var(--white);
-  font-size: 1.2rem;
-  font-weight: 100;
-  margin-top: -20px;
-  display: flex;
-  justify-content: end;
-  align-items: center;
-  text-align: justify;
-
-
-}
-
-.countainertopic {
-   display: grid;
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: 1fr;
-}
-
-.countainertopic2 {
-   display: grid;
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: 1fr 1fr 1fr;
-    
-}
-
-.iconbox {
-  border-radius: 50%;
-  background: var(--yellow);
-  width: 70px;
-  height: 70px;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -681,75 +661,57 @@ a {
 
 .pricemensal {
   color: var(--white);
-  margin-top: -20px;
+  line-height: 1.5rem;
   display: flex;
-  justify-content: space-around;
+  justify-content: center;
   flex-direction: column;
   align-items: center;
 
 
 }
 
-.pricesecm1 {
-
-  color: var(--white);
-  font-size: 2.4rem;
-  font-weight: 500;
-  margin-top: -5px;
-  padding: 2px;
-  padding-right: 5px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  text-align: justify;
-
-
-}
-
-
-.pricesecm {
-
-  color: var(--white);
-  font-size: 2.4rem;
-  font-weight: 500;
-  padding: 2px;
-  margin-top: -5px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  text-align: justify;
-
-}
-
-
-
 .opcoes {
   background: var(--yellow);
   color: var(--black);
   border-radius: 10px;
   font-size: 1.2rem;
-  font-weight: 100;
+  font-weight: 500;
   display: flex;
   justify-content: center;
   align-items: center;
   height: 40px;
+  width: 400px;
 }
 
-.opcoes1 {
+.boxbuy{
+  width: 400px;
+  height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 
+}
+
+.buy{
   background: var(--yellow);
-  color: var(--black);
-  border-radius: 10px;
-  font-size: 1.2rem;
-  font-weight: 100;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+  width: 410px;
   height: 40px;
-  width: 200px;
-
-
+  border-radius: 10px;
+  border: none;
+  font-weight: 500;
+  color: var(--black);
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
+
+.buy:hover{
+  transform: scale(1.05);
+  transition: 1s ease-in-out;
+  cursor: pointer;
+}
+
 
 
 /* Agenda e horários */
@@ -1022,21 +984,24 @@ strong {
 
   }
 
-  .titleplans {
-    min-width: auto;
-    font-size: 1.9rem;
-    text-align: center;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
+  .cartoes {
+  flex: 0 0 250px;
+  background: yellow;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(169, 172, 24, 0.08);
+}
 
-  }
+.buy{
+  width: 250px;
+}
 
   .cardssec {
     min-width: auto;
     display: flex;
     flex-direction: column;
+    line-height: 2.5rem;
+    padding: 0 20px;
 
   }
 
@@ -1056,54 +1021,10 @@ strong {
     align-items: center;
     justify-content: center;
     width: 100%;
+    line-height: 5.5rem;
   }
 
-  .countainertopic {
-   display: grid;
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: 1fr;
-    justify-content: center;
-    align-items: center;
-   
-   
-}
-
-.countainertopic2 {
-   display: grid;
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: 1fr 1fr 1fr;
-    
-}
-
-
-  .topic,
-  .topicsec {
-    font-size: 1.5rem;
-    text-align: justify;
-    display: flex;
-    align-items: center;
-
-  }
-
-  .iconbox {
-
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 60px;
-    height: 60px;
-
-
-  }
-
-  .iconplans {
-    width: 40px;
-    height: 40px;
-  }
-
-  .opcoes,
-  .opcoes1 {
+  .opcoes{
 
     width: 100%;
   }
