@@ -219,6 +219,28 @@ a {
   font-size: .76rem;
 }
 
+/* animação scroll*/
+.reveal {
+
+  opacity: 0;
+  transform: translateY(60px);
+
+  transition:
+   opacity 0.8s ease,
+   transform 0.8s ease;
+}
+
+.reveal.esquerda{
+  transform: translateX(-80px);
+}
+.reveal.direita{
+  transform: translateX(80px);
+
+}
+.reveal.ativo{
+  opacity: 1;
+  transform: translate(0, 0);
+}
 .hero h1 {
   font-size: clamp(3rem, 7vw, 6.5rem);
   line-height: .88;
@@ -291,7 +313,7 @@ a {
 .section.yellow {
   background: var(--yellow);
   color: var(--black);
-  border: 1px solid #0003;
+  
 
 }
 
