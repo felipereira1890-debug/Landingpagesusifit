@@ -241,6 +241,11 @@ a {
   opacity: 1;
   transform: translate(0, 0);
 }
+
+html, body {
+  overflow-x: clip;
+}
+
 .hero h1 {
   font-size: clamp(3rem, 7vw, 6.5rem);
   line-height: .88;
@@ -552,6 +557,9 @@ a {
 }
 
 .photo:nth-child(4) {
+  background: linear-gradient(145deg, #333, #bb9500);
+}
+.photo:nth-child(5) {
   background: linear-gradient(145deg, #333, #bb9500);
 }
 
