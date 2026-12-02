@@ -1035,7 +1035,7 @@ strong {
   /* seção de planos*/
 
 
-  }
+  
 
   .cartoes {
   flex: 0 0 250px;
@@ -1118,3 +1118,4 @@ strong {
     padding: 70px 0;
   }
 
+}
