@@ -598,13 +598,14 @@ html, body {
   padding: 20px;
   display: flex;
   height: 100%;
+  
  
   
 }
 
 .cartoes:hover {
 
-  transform: scale(1.02);
+  transform: scale(1.05);
   transition: 1s ease-in-out;
 }
 
@@ -628,9 +629,8 @@ html, body {
 .cardsplans {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 5px;
-  text-align: center;
-
+  
+  
 
 }
 
@@ -640,17 +640,33 @@ html, body {
   border-radius: 10px;
   color: var(--white);
   text-align: left;
-  min-height: 100vh;
+  min-height: 80vh;
   display: grid;
   justify-content: center;
-  align-items: flex-start;
-  padding: 20px;
-  line-height: 1.5rem;
+  align-items: center;
+  padding: 30px;
+  line-height: 1.2rem;
+  margin: -15px;
   
-
-
 }
 
+.modelplan {
+  font-size: 2.5rem;
+  font-weight: 600;
+  margin: -5px;
+  text-shadow: 1px 1px 1px yellow;
+}
+
+ul{
+  padding: 20px;
+  margin: -5px;
+}
+
+li{
+  font-size: 1.3rem;
+  line-height: 1.9rem;
+  margin: -2px;
+}
 
 
 /* Animação nos preços da seção planos*/
@@ -673,7 +689,7 @@ html, body {
 
 .price {
   color: var(--white);
-  font-size: 5.9rem;
+  font-size: 4.9rem;
   font-weight: 900;
 
 }
@@ -691,11 +707,14 @@ html, body {
 
 .pricemensal {
   color: var(--white);
-  line-height: 1.5rem;
+  line-height: 0.8rem;
+  font-size: 0.8rem;
   display: flex;
   justify-content: center;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
+  margin: -30px;
 
 
 }
@@ -710,7 +729,7 @@ html, body {
   justify-content: center;
   align-items: center;
   height: 40px;
-  width: 400px;
+  width: 300px;
 }
 
 .boxbuy{
@@ -724,7 +743,7 @@ html, body {
 
 .buy{
   background: var(--yellow);
-  width: 410px;
+  width: 300px;
   height: 40px;
   border-radius: 10px;
   border: none;
@@ -734,12 +753,16 @@ html, body {
   display: flex;
   align-items: center;
   justify-content: center;
+  
+  
 }
 
 .buy:hover{
+  background: rgb(65, 172, 65);
   transform: scale(1.05);
-  transition: 1s ease-in-out;
+  transition: 0.11ms ease-in-out;
   cursor: pointer;
+  
 }
 
 
@@ -1009,8 +1032,7 @@ strong {
   }
 
   /* seção de planos*/
-  .cardsplans {
-    grid-template-columns: 1fr;
+
 
   }
 
@@ -1027,12 +1049,29 @@ strong {
 }
 
   .cardssec {
-    min-width: auto;
+    
     display: flex;
     flex-direction: column;
-    line-height: 2.5rem;
-    padding: 0 20px;
+    line-height: 1.9rem;
+    padding: 20px;
+    min-height: 50%;
+  
+  }
 
+  .modelplan {
+  font-size: 2.5rem;
+  font-weight: 600;
+  margin: 0px;
+}
+  ul{
+    padding: 20px;
+   
+  }
+
+  li{
+    font-size: 1.0rem;
+    line-height: 1.8rem;
+    margin: 2px;
   }
 
   .pricesec,
@@ -1045,18 +1084,23 @@ strong {
   }
 
   .pricemensal {
-    font-size: 2.5rem;
+    font-size: 0.5rem;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
     width: 100%;
     line-height: 5.5rem;
+    
   }
 
   .opcoes{
 
-    width: 100%;
+    font-size: 1.0rem;
+    width: 250px;
+    height: 40px;
+    line-height: 1.0rem;
+    margin-top: -10px;
   }
 
   .animals {
@@ -1072,4 +1116,4 @@ strong {
   .section {
     padding: 70px 0;
   }
-}
+
