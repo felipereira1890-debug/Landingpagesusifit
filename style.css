@@ -166,11 +166,12 @@ a {
   border: 0;
   cursor: pointer;
   padding: 14px 20px;
-  border-radius: 999px;
+  border-radius: 20px;
   font-weight: 900;
   transition: .25s;
   background: var(--yellow);
   color: var(--black);
+  animation: pulsar 5.0s infinite;
 
 }
 
@@ -195,7 +196,7 @@ a {
 }
 
 .hero:before {
-  content: "";
+  
   position: absolute;
   inset: 0;
   opacity: .16;
