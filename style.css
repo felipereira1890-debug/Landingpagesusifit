@@ -652,10 +652,14 @@ html, body {
 }
 
 .modelplan {
-  font-size: 2.5rem;
-  font-weight: 600;
+  font-size: 2.9rem;
+  font-weight: 900;
   margin: -5px;
-  text-shadow: 1px 1px 1px yellow;
+}
+
+.descont{
+  color:black;
+  font-size: 1.9rem;
 }
 
 ul{
@@ -664,7 +668,7 @@ ul{
 }
 
 li{
-  font-size: 1.3rem;
+  font-size: 1.0rem;
   line-height: 1.9rem;
   margin: -2px;
 }
@@ -691,6 +695,13 @@ li{
 .price {
   color: var(--white);
   font-size: 4.9rem;
+  font-weight: 900;
+
+}
+
+.pricean{
+   color: var(--white);
+  font-size: 4.0rem;
   font-weight: 900;
 
 }
@@ -731,6 +742,21 @@ li{
   align-items: center;
   height: 40px;
   width: 300px;
+}
+
+del{
+  color:red;
+}
+.opcoes2{
+  color: rgb(64, 255, 47);
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin:0;
+  
 }
 
 .boxbuy{
@@ -1054,15 +1080,15 @@ strong {
     
     display: flex;
     flex-direction: column;
-    line-height: 1.9rem;
+    line-height: 1.2rem;
     padding: 20px;
-    min-height: 50%;
+    min-height: 10%;
   
   }
 
   .modelplan {
   font-size: 2.5rem;
-  font-weight: 600;
+  font-weight: 900;
   margin: 0px;
 }
   ul{
@@ -1102,8 +1128,21 @@ strong {
     width: 250px;
     height: 40px;
     line-height: 1.0rem;
-    margin-top: -10px;
+    margin-top: -18px;
   }
+  .opcoes2{
+  color: rgb(64, 255, 47);
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-top: -70px;
+  }
+  
+
 
   .animals {
     margin-top: 25px;
