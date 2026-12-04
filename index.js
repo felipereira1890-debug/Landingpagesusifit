@@ -1,6 +1,8 @@
 // Susi Fit — index.js
 // O HTML original não tinha nenhum JavaScript (as animações e o scroll suave
-// são feitos só com CSS). Este arquivo fica pronto para receber seus scripts.
+
+
+// Efeito reveal.
 
 const elementos = document.querySelectorAll(".reveal");
 
@@ -21,5 +23,50 @@ const observer = new IntersectionObserver((entradas) => {
 elementos.forEach((elemento) => {
   observer.observe(elemento);
 });
-  // Exemplo: coloque aqui interações futuras (menu mobile, formulários, etc.)
 
+
+  // toch no carrossel
+
+  const carrossel = document.querySelector('.carrossel-infinito');
+  const trilha = document.querySelector('.trilha');
+
+  let arrastando = false;
+  let inicio = 0;
+  let tempInicial = 0;
+
+  const animacao = trilha.getAnimations()[0];
+
+  const duracao = 15000; // duração da animação em milissegundos
+  const velocidade = (trilha.scrollWidth / 2) / duracao; // velocidade em pixels por milissegundo
+
+  carrossel.addEventListener('pointerdown', (e) => {
+    arrastando = true;
+    inicioX = e.clientX;
+    tempoInicial = Number(animacao.currentTime);
+    animacao.pause();
+
+    carrossel.setPointerCapture(e.pointerId);
+  });
+
+  carrossel.addEventListener('pointermove', (e) => {
+
+    if (!arrastando) return;
+    const distancia = e.clientX - inicioX;
+
+    let novoTempo = tempoInicial - (distancia / velocidade);
+
+    novoTempo = (novoTempo % duracao) + duracao % duracao;
+
+    animacao.currentTime = novoTempo;
+  });
+
+  function finalizarArraste() {
+    if (!arrastando) return;
+    arrastando = false;
+    animacao.play();
+
+  }
+  carrossel.addEventListener('pointerup', finalizarArraste);
+  carrossel.addEventListener('pointerleave', finalizarArraste);
+
+ 

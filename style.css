@@ -576,6 +576,10 @@ html, body {
   overflow: hidden;
   width: 100%;
   padding: 20px 0;
+  /* para arrastar o carrossel com o mause ou touch */
+  touch-action: pan-y;
+  user-select: none;
+  cursor: grab;
 }
 
 .trilha {
