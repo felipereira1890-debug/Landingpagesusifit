@@ -427,11 +427,36 @@ html, body {
   overflow: hidden;
 }
 
+/* Teste de efeitos hover nas imagens 
+
+.poster {
+  position: relative;
+  width: 300px;
+  height: 200px;
+  overflow: hidden;
+}
+
+.poster img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.3s ease;
+}
+
+.poster .img-hover {
+  opacity: 0;
+}
+
+.poster:hover .img-hover {
+  opacity: 1;
+}
+  --------------------------------------*/
+
 .imgsusi {
-
   min-width: 100%;
-
-
 }
 
 .poster:before {
@@ -587,6 +612,7 @@ html, body {
   width: max-content;
   /* Faz a trilha ter a soma exata dos dois grupos */
   animation: rolar 15s linear infinite;
+  
 }
 
 .grupo {
@@ -717,6 +743,7 @@ li{
   display: flex;
   justify-content: center;
   align-items: center;
+  
 
 }
 
@@ -769,6 +796,7 @@ del{
   display: flex;
   align-items: center;
   justify-content: center;
+ 
 
 }
 
@@ -784,6 +812,8 @@ del{
   display: flex;
   align-items: center;
   justify-content: center;
+   
+  
   
   
 }
