@@ -27,14 +27,31 @@ body {
 }
 
 audio {
- 
+  position: fixed;
+  left: 20px;
+  bottom: 100px;
   z-index: 1000;
- 
-  border-radius: 8px;
   padding: 5px;
-  width: 100%;
-  height: 35px;
+  width: 30%;
+  height: 60px;
   filter: invert(1);
+}
+.player-container {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1000;
+  
+  /* Começa visível (ou mude para opacity: 0 se quiser que comece escondido) */
+  opacity: 1;
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+/* Classe que será adicionada pelo JS quando o scroll parar */
+.player-container.escondido {
+  opacity: 0;
+  pointer-events: none; /* Evita cliques acidentais quando invisível */
+  transform: translateY(15px); /* Pequeno efeito de descida ao sumir */
 }
 
 a {

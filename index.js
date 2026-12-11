@@ -69,4 +69,18 @@ elementos.forEach((elemento) => {
   carrossel.addEventListener('pointerup', finalizarArraste);
   carrossel.addEventListener('pointerleave', finalizarArraste);
 
- 
+ const player = document.getElementById('player-flutuante');
+let temporizadorScroll;
+
+window.addEventListener('scroll', () => {
+  // 1. Mostra o player imediatamente ao rolar
+  player.classList.remove('escondido');
+
+  // 2. Limpa o cronômetro anterior enquanto ainda estiver rolando
+  clearTimeout(temporizadorScroll);
+
+  // 3. Inicia um novo cronômetro para esconder após parar de rolar
+  temporizadorScroll = setTimeout(() => {
+    player.classList.add('escondido');
+  }, 3000); // 3000ms = 3 segundo parado para sumir
+});
