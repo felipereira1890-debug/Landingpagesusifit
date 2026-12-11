@@ -1,4 +1,5 @@
 :root {
+  --marrom: #C8A27C;
   --yellow: #ffd400;
   --yellow2: #ffb800;
   --black: #090909;
@@ -33,6 +34,7 @@ audio {
   z-index: 1000;
   padding: 5px;
   width: 30%;
+  min-width: 200px;
   height: 60px;
   filter: invert(1);
 }
@@ -82,6 +84,11 @@ a {
   width: 100%;
 
 
+}
+
+.imgcafe {
+  width: 100%;
+  border-radius: 10px;
 }
 
 .imgps {
@@ -452,7 +459,7 @@ html, body {
 }
 
 /* Teste de efeitos hover nas imagens 
-
+*/
 .poster {
   position: relative;
   width: 300px;
